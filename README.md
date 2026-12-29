@@ -20,5 +20,5 @@ Focus: Computer Science & Web Technologies
 🌐 Connect with me:
 
 Portfolio: https://adityamathurweb.netlify.app
-LinkedIn: adityamathurweb
-Instagram:Aditya_mathurrrr
+LinkedIn:  https://www.linkedin.com/in/adityamathurweb
+Instagram: https://instagram.com/aditya_mathurrrr
